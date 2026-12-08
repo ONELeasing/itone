@@ -1,0 +1,1 @@
+import{t as e}from"./api-D83HLbrM.js";async function t(t,n,r){return(await e.get(`/payment-qr/${t}/search`,{params:{by:n===`name`?`name`:`contract`,q:r}})).data}export{t};
